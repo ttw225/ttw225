@@ -27,7 +27,7 @@ jobs:
       # copied into _publish/ before the next invocation overwrites it.
       - name: Generate light theme cards
         # vn7n24fzkq/github-profile-summary-cards v0.12.0
-        uses: vn7n24fzkq/github-profile-summary-cards@d9632798b299e9ad6940449a859c30742eb5b549
+        uses: vn7n24fzkq/github-profile-summary-cards@b3a5e6338c3e18d17c57d7e5e14748681ae433b0
         env:
           GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || github.token }}
         with:
@@ -43,7 +43,7 @@ jobs:
 
       - name: Generate dark theme cards
         # vn7n24fzkq/github-profile-summary-cards v0.12.0
-        uses: vn7n24fzkq/github-profile-summary-cards@d9632798b299e9ad6940449a859c30742eb5b549
+        uses: vn7n24fzkq/github-profile-summary-cards@b3a5e6338c3e18d17c57d7e5e14748681ae433b0
         env:
           GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || github.token }}
         with:
